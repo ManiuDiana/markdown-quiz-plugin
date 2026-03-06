@@ -62,8 +62,6 @@ This README is just a quick start guide. The plugin supports advanced features l
 * **Dropdowns:** `{{Correct|Wrong1|Wrong2}}`
 * **Detailed Explanations & Anchors:** `@explanation: Read more [here](#anchor)`
 
-**For the complete keyword reference, advanced usage, and FAQ, please see our [Full Documentation](https://botosel04.github.io/markdown-quiz-plugin/documentation/).**
-
 ## 🤝 Contributions
 
 We welcome contributions from the community!
@@ -73,6 +71,3 @@ We welcome contributions from the community!
 3. Install dependencies: `pip install -e .`
 4. Create a new branch, make your changes, and submit a Pull Request.
 
-## 📄 License
-
-[MIT](https://choosealicense.com/licenses/mit/)
